@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[CrowdStrike Falcon Cloud Security](https://crowdstrike.com)**  
-
-  Unified cloud-native application protection platform (CNAPP) combining lightweight sensor-based runtime workload protection, EDR, and adversary threat intelligence.
-
-
-
-- **[Palo Alto Prisma Cloud](https://paloaltonetworks.com)**  
-
-  Enterprise CNAPP and CWPP suite providing runtime defense, container/host vulnerability management, web application & API security (WAAS), and microsegmentation.
-
-
-
-- **[Wiz Runtime Sensor](https://wiz.io)**  
-
-  Agentless cloud security graph paired with a lightweight eBPF runtime sensor for real-time process, network, and file anomaly detection across containers and VMs.
-
-
-
-- **[Datadog Cloud Workload Security (CWS)](https://datadoghq.com)**  
-
-  eBPF-powered real-time threat detection and file integrity monitoring integrated directly into the Datadog observability agent.
-
-
-
-- **[SentinelOne Singularity Cloud Workload Security](https://sentinelone.com)**  
-
-  Autonomous AI-driven runtime protection and EDR platform defending Linux/Windows cloud servers, containers, and Kubernetes workloads against zero-day attacks.
-
-
-
-- **[Sysdig Secure](https://sysdig.com)**  
-
-  Enterprise cloud-native runtime security platform built atop open-source Falco, offering real-time threat detection, inline drift control, and posture management.
-
-
-
-- **[Aqua Security](https://aquasec.com)**  
-
-  Full-lifecycle cloud-native security platform covering container image assurance, eBPF runtime protection, and Kubernetes security posture management.
-
-
-
-- **[Lacework FortiCNAPP](https://lacework.com)**  
-
-  Data-driven cloud workload protection and anomaly detection platform leveraging behavioral Polygraph baselining across multi-cloud workloads.
-
-
-
-- **[Upwind](https://upwind.io)**  
-
-  Runtime-first CNAPP utilizing eBPF telemetry to map live application topology, prioritize exploitable vulnerabilities, and block active runtime attacks.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Market Cap & Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palo Alto Prisma Cloud](https://paloaltonetworks.com)** | Enterprise CNAPP and CWPP suite providing runtime defense, container/host vulnerability management, WAAS, and microsegmentation. | ~$9,000+/year (minimum 100 Prisma Cloud Credits; credit-based consumption) | 30-day PoC / evaluation via sales or AWS Marketplace (no self-serve free tier) | ~$360B market cap (~$11.48B annual revenue) |
+| **[CrowdStrike Falcon Cloud Security](https://crowdstrike.com)** | Unified CNAPP combining lightweight sensor-based runtime workload protection, EDR, and adversary threat intelligence. | $59.99/device/year (Falcon Go, capped at 100 devices); Cloud Security quoted per workload | 15-day free trial (no credit card required; excludes Falcon Complete & Next-Gen SIEM) | ~$240B–$278B market cap (~$4.81B annual revenue) |
+| **[Lacework FortiCNAPP](https://lacework.com)** | Data-driven cloud workload protection and anomaly detection platform leveraging behavioral Polygraph baselining across multi-cloud workloads. | Consumption-based by protected cloud resources/vCPUs (custom Fortinet enterprise quote) | Sales-assisted PoC / demo via Fortinet or cloud marketplace (no self-serve free tier) | ~$125B–$135B market cap (~$6.8B–$7.1B TTM revenue) |
+| **[Datadog Cloud Workload Security (CWS)](https://datadoghq.com)** | eBPF-powered real-time threat detection and file integrity monitoring integrated directly into the Datadog observability agent. | $15/host/month (annual) or $18/host/month (on-demand), plus Infrastructure plan ($15/host/mo Pro) | 14-day free trial across platform and security modules (no credit card required) | ~$63B–$67B market cap (~$1.2B/quarter revenue) |
+| **[Wiz Runtime Sensor](https://wiz.io)** | Agentless cloud security graph paired with a lightweight eBPF runtime sensor for real-time process, network, and file anomaly detection. | ~$24,000–$25,000/year (baseline tier covering up to ~100 workloads) | 14-day free trial (full access to connect a cloud environment via request) | $32B valuation (~$750M–$1B ARR) |
+| **[SentinelOne Singularity Cloud Workload Security](https://sentinelone.com)** | Autonomous AI-driven runtime protection and EDR platform defending Linux/Windows cloud servers, containers, and Kubernetes workloads. | $159–$179.99/endpoint or workload/year | Sales-assisted PoC / evaluation window via sales or certified partners (no self-serve free tier) | ~$11.1B–$11.6B market cap (~$1.0B–$1.09B TTM revenue) |
+| **[Upwind](https://upwind.io)** | Runtime-first CNAPP utilizing eBPF telemetry to map live application topology, prioritize exploitable vulnerabilities, and block active runtime attacks. | Custom quote based on cloud footprint (workloads, containers, AWS/Azure scale) | Free trial available via AWS Marketplace / sales for eligible enterprise customers | $3.8B valuation (~$80M+ ARR) |
+| **[Sysdig Secure](https://sysdig.com)** | Enterprise cloud-native runtime security platform built atop open-source Falco, offering real-time threat detection, inline drift control, and posture management. | Host-based licensing (custom quote based on nodes/compute instances) | 30-day free trial for Sysdig Secure / CNAPP (14-day trial for Sysdig AI Defense) | $2.5B valuation (~$283M est. ARR) |
+| **[Aqua Security](https://aquasec.com)** | Full-lifecycle cloud-native security platform covering container image assurance, eBPF runtime protection, and Kubernetes security posture management. | ~$10,000+/year (priced per code repo for Dev Security and per workload for Cloud Security) | Sales-assisted sandbox/PoC trial (no commercial free tier; open-source Trivy is free forever) | $1B valuation (~$90M–$100M+ est. revenue) |
 
 
 
