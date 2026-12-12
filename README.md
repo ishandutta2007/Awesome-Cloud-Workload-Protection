@@ -57,81 +57,81 @@ The global **Cloud Workload Protection Platform (CWPP)** market is estimated at 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
+- **[Trivy](https://github.com/aquasecurity/trivy)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   Comprehensive, fast open-source security scanner for container images, filesystems, Git repositories, Kubernetes clusters, and IaC configurations.
 
-- **[Firecracker](https://github.com/firecracker-microvm/firecracker)** [![GitHub stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
+- **[Firecracker](https://github.com/firecracker-microvm/firecracker)** [![GitHub_Stars](https://img.shields.io/github/stars/firecracker-microvm/firecracker?style=social&color=white)](https://github.com/firecracker-microvm/firecracker/stargazers)  
   Open-source Virtual Machine Monitor (VMM) created by AWS for running ultra-lightweight, strongly isolated microVMs for serverless and multi-tenant workloads.
 
-- **[Cilium](https://github.com/cilium/cilium)** [![GitHub stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
+- **[Cilium](https://github.com/cilium/cilium)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers)  
   eBPF-based networking, observability, and L3–L7 security policy enforcement with transparent encryption and identity-aware microsegmentation.
 
-- **[osquery](https://github.com/osquery/osquery)** [![GitHub stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
+- **[osquery](https://github.com/osquery/osquery)** [![GitHub_Stars](https://img.shields.io/github/stars/osquery/osquery?style=social&color=white)](https://github.com/osquery/osquery/stargazers)  
   SQL-powered operating system instrumentation and monitoring framework exposing Linux, macOS, and Windows workload state as relational tables.
 
-- **[gVisor](https://github.com/google/gvisor)** [![GitHub stars](https://img.shields.io/github/stars/google/gvisor?style=social&color=white)](https://github.com/google/gvisor/stargazers)  
+- **[gVisor](https://github.com/google/gvisor)** [![GitHub_Stars](https://img.shields.io/github/stars/google/gvisor?style=social&color=white)](https://github.com/google/gvisor/stargazers)  
   Application kernel written in Go that provides an additional sandboxed isolation boundary between containerized workloads and the host Linux kernel.
 
-- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   Open-source XDR and SIEM platform providing unified endpoint, cloud workload, container, and Kubernetes threat detection and compliance monitoring.
 
-- **[Grype](https://github.com/anchore/grype)** [![GitHub stars](https://img.shields.io/github/stars/anchore/grype?style=social&color=white)](https://github.com/anchore/grype/stargazers)  
+- **[Grype](https://github.com/anchore/grype)** [![GitHub_Stars](https://img.shields.io/github/stars/anchore/grype?style=social&color=white)](https://github.com/anchore/grype/stargazers)  
   Fast vulnerability scanner by Anchore for container images, filesystems, and SBOMs.
 
-- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub_Stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
   CNCF-incubating Kubernetes security platform providing risk analysis, NSA/MITRE posture hardening, eBPF-driven runtime relevancy filtering, and RBAC visualization.
 
-- **[Clair](https://github.com/quay/clair)** [![GitHub stars](https://img.shields.io/github/stars/quay/clair?style=social&color=white)](https://github.com/quay/clair/stargazers)  
+- **[Clair](https://github.com/quay/clair)** [![GitHub_Stars](https://img.shields.io/github/stars/quay/clair?style=social&color=white)](https://github.com/quay/clair/stargazers)  
   Open-source project for static analysis of vulnerabilities in OCI and Docker application containers, widely used in enterprise container registries.
 
-- **[Syft](https://github.com/anchore/syft)** [![GitHub stars](https://img.shields.io/github/stars/anchore/syft?style=social&color=white)](https://github.com/anchore/syft/stargazers)  
+- **[Syft](https://github.com/anchore/syft)** [![GitHub_Stars](https://img.shields.io/github/stars/anchore/syft?style=social&color=white)](https://github.com/anchore/syft/stargazers)  
   CLI tool and library by Anchore for generating Software Bills of Materials (SBOMs) from container images and filesystems.
 
-- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF-graduated cloud-native runtime security engine that parses Linux kernel syscalls via eBPF and kernel modules to detect anomalous container and host behavior in real time.
 
-- **[Kata Containers](https://github.com/kata-containers/kata-containers)** [![GitHub stars](https://img.shields.io/github/stars/kata-containers/kata-containers?style=social&color=white)](https://github.com/kata-containers/kata-containers/stargazers)  
+- **[Kata Containers](https://github.com/kata-containers/kata-containers)** [![GitHub_Stars](https://img.shields.io/github/stars/kata-containers/kata-containers?style=social&color=white)](https://github.com/kata-containers/kata-containers/stargazers)  
   Open-source container runtime building lightweight virtual machines that feel and perform like containers while providing hardware-enforced workload isolation.
 
-- **[Kyverno](https://github.com/kyverno/kyverno)** [![GitHub stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
+- **[Kyverno](https://github.com/kyverno/kyverno)** [![GitHub_Stars](https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white)](https://github.com/kyverno/kyverno/stargazers)  
   Kubernetes-native policy engine allowing security teams to validate, mutate, and enforce workload hardening rules as standard Kubernetes resources.
 
-- **[kube-bench](https://github.com/aquasecurity/kube-bench)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/kube-bench?style=social&color=white)](https://github.com/aquasecurity/kube-bench/stargazers)  
+- **[kube-bench](https://github.com/aquasecurity/kube-bench)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/kube-bench?style=social&color=white)](https://github.com/aquasecurity/kube-bench/stargazers)  
   Open-source security auditing tool checking whether Kubernetes clusters are deployed securely against CIS Kubernetes Benchmarks.
 
-- **[Project Calico](https://github.com/projectcalico/calico)** [![GitHub stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
+- **[Project Calico](https://github.com/projectcalico/calico)** [![GitHub_Stars](https://img.shields.io/github/stars/projectcalico/calico?style=social&color=white)](https://github.com/projectcalico/calico/stargazers)  
   Cloud-native networking and network security solution for containers, virtual machines, and native host-based workloads.
 
-- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
+- **[Pixie](https://github.com/pixie-io/pixie)** [![GitHub_Stars](https://img.shields.io/github/stars/pixie-io/pixie?style=social&color=white)](https://github.com/pixie-io/pixie/stargazers)  
   CNCF open-source observability tool for Kubernetes applications using eBPF for zero-instrumentation telemetry and runtime visibility.
 
-- **[Sigstore (Cosign)](https://github.com/sigstore/cosign)** [![GitHub stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
+- **[Sigstore (Cosign)](https://github.com/sigstore/cosign)** [![GitHub_Stars](https://img.shields.io/github/stars/sigstore/cosign?style=social&color=white)](https://github.com/sigstore/cosign/stargazers)  
   Cryptographic container image signing, verification, and storage in OCI registries before workloads execute.
 
-- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
+- **[Tetragon (Cilium)](https://github.com/cilium/tetragon)** [![GitHub_Stars](https://img.shields.io/github/stars/cilium/tetragon?style=social&color=white)](https://github.com/cilium/tetragon/stargazers)  
   eBPF-based security observability and runtime enforcement engine from the Cilium project capable of blocking malicious syscalls and network activity synchronously in-kernel.
 
-- **[kube-hunter](https://github.com/aquasecurity/kube-hunter)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/kube-hunter?style=social&color=white)](https://github.com/aquasecurity/kube-hunter/stargazers)  
+- **[kube-hunter](https://github.com/aquasecurity/kube-hunter)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/kube-hunter?style=social&color=white)](https://github.com/aquasecurity/kube-hunter/stargazers)  
   Open-source penetration testing tool that hunts for security weaknesses and exposed workloads in Kubernetes clusters.
 
-- **[Parca](https://github.com/parca-dev/parca)** [![GitHub stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
+- **[Parca](https://github.com/parca-dev/parca)** [![GitHub_Stars](https://img.shields.io/github/stars/parca-dev/parca?style=social&color=white)](https://github.com/parca-dev/parca/stargazers)  
   Continuous eBPF-based profiling for analyzing CPU, memory, and workload performance/anomalies with low overhead.
 
-- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
+- **[Tracee (Aqua Security)](https://github.com/aquasecurity/tracee)** [![GitHub_Stars](https://img.shields.io/github/stars/aquasecurity/tracee?style=social&color=white)](https://github.com/aquasecurity/tracee/stargazers)  
   Linux runtime security and forensics tool leveraging eBPF to trace system calls, detect container escape patterns, and capture security events.
 
-- **[OPA Gatekeeper](https://github.com/open-policy-agent/gatekeeper)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers)  
+- **[OPA Gatekeeper](https://github.com/open-policy-agent/gatekeeper)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/gatekeeper?style=social&color=white)](https://github.com/open-policy-agent/gatekeeper/stargazers)  
   CNCF-graduated customizable admission webhook for Kubernetes enforcing Rego-based security policies on pods, images, and workload privileges before deployment.
 
-- **[KubeArmor](https://github.com/kubearmor/KubeArmor)** [![GitHub stars](https://img.shields.io/github/stars/kubearmor/KubeArmor?style=social&color=white)](https://github.com/kubearmor/KubeArmor/stargazers)  
+- **[KubeArmor](https://github.com/kubearmor/KubeArmor)** [![GitHub_Stars](https://img.shields.io/github/stars/kubearmor/KubeArmor?style=social&color=white)](https://github.com/kubearmor/KubeArmor/stargazers)  
   Cloud-native runtime security enforcement system using eBPF and Linux Security Modules (LSM) to restrict process, file, and network behavior at the kernel level.
 
-- **[NeuVector (SUSE Security)](https://github.com/neuvector/neuvector)** [![GitHub stars](https://img.shields.io/github/stars/neuvector/neuvector?style=social&color=white)](https://github.com/neuvector/neuvector/stargazers)  
+- **[NeuVector (SUSE Security)](https://github.com/neuvector/neuvector)** [![GitHub_Stars](https://img.shields.io/github/stars/neuvector/neuvector?style=social&color=white)](https://github.com/neuvector/neuvector/stargazers)  
   Full-lifecycle open-source container security platform featuring deep packet inspection (DPI) container firewalls, zero-trust process/file baselines, and DLP.
 
-- **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falcosidekick?style=social&color=white)](https://github.com/falcosecurity/falcosidekick/stargazers)  
+- **[Falcosidekick](https://github.com/falcosecurity/falcosidekick)** [![GitHub_Stars](https://img.shields.io/github/stars/falcosecurity/falcosidekick?style=social&color=white)](https://github.com/falcosecurity/falcosidekick/stargazers)  
   Companion daemon for routing real-time Falco runtime security alerts to Slack, PagerDuty, Kafka, and SIEM pipelines.
 
 > **💡 Frameworks for building custom systems**: Combine **Falco** or **Tetragon**, **Trivy + Kyverno**, **Cilium**, and **Wazuh** for a zero-lock-in, defense-in-depth Cloud Workload Protection stack.
