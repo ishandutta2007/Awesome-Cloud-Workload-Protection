@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Awesome Cloud Workload Protection Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B19"/>
+      <stop offset="50%" stop-color="#0D1730"/>
+      <stop offset="100%" stop-color="#091E2C"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Dynamic Glowing Orbs (Background) -->
+  <circle cx="220" cy="160" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="150" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="150;180;150" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Security Pulse Rings (Left Side, Behind Text) -->
+  <g transform="translate(135, 160)" opacity="0.55">
+    <circle r="48" fill="none" stroke="#00F5D4" stroke-width="1.5" stroke-dasharray="6 4">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="68" fill="none" stroke="#38BDF8" stroke-width="1" stroke-dasharray="10 6">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="24s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="30" fill="none" stroke="#818CF8" stroke-width="1.5">
+      <animate attributeName="r" values="28;38;28" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Shield Icon -->
+    <path d="M0 -24 L20 -15 L20 2 C20 15 10 24 0 28 C-10 24 -20 15 -20 2 L-20 -15 Z" fill="#0F172A" stroke="#00F5D4" stroke-width="2"/>
+    <path d="M-7 1 L-2 6 L8 -5" fill="none" stroke="#00F5D4" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Animated Data Flow Line (Bottom) -->
+  <path d="M 60 285 L 1140 285" stroke="#1E293B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 60 285 L 260 285" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round">
+    <animate attributeName="d" values="M 60 285 L 260 285; M 940 285 L 1140 285; M 60 285 L 260 285" dur="6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground: Title & Subtitle (Always on top, never occluded) -->
+  <g>
+    <text x="235" y="128" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">
+      Awesome Cloud Workload Protection
+    </text>
+    <rect x="235" y="145" width="120" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="235" y="182" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#CBD5E1">
+      Curated CWPP, eBPF Runtime Security, Container Defense &amp; Kubernetes Hardening
+    </text>
+    <text x="235" y="220" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#38BDF8">
+      SaaS Platforms  •  Open-Source eBPF &amp; Runtime Tools  •  DevSecOps &amp; SRE Reference
+    </text>
+  </g>
+</svg>
